@@ -1,0 +1,1 @@
+return (function(...) local _xklcjycbd=(bit32 and bit32.bxor) or (bit and bit.bxor) or (function() local function _x(a,b) local r,p=0,1 for _=1,8 do local ab,bb=a%2,b%2 if ab~=bb then r=r+p end a=(a-ab)/2;b=(b-bb)/2;p=p*2 end return r end return _x end)() local _0x47783ec=unpack or table.unpack local _ksvqeor_ql=(getfenv and getfenv()) or _G l

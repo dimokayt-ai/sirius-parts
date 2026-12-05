@@ -1,0 +1,1 @@
+=_v then return _0xf26a(_h,3) elseif _v==math.huge then return _0xf26a(_h,1) elseif _v==-math.huge then return _0xf26a(_h,2) end _h=_0xf26a(_h,0);_h=_0xf26a(_h,(_v<0 or (_v==0 and 1/_v<0)) and 1 or 0) local _m,_e=math.frexp(math.abs(_v));_h=lII1Il111Il(_h,_e+2048);_m=_m*9007199254740992 for _i=1,7 do _h=_0xf26a(_h,_m%256);_m=math.floor(_m/256) 

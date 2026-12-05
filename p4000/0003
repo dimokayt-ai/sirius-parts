@@ -1,0 +1,1 @@
+} for _i=1,#_v.q do _state=(_state*_v.a+_v.d+_previous*257+_i)%65536 local _mask=_xklcjycbd(math.floor(_state/256),_state%256) _previous=_xklcjycbd(_v.q[_i],_mask);_out[_i]=_previous end return _out end local function lII1Il111Il(_h,_v) if type(_v)~="number" or _v<0 or _v>=4294967296 or _v~=math.floor(_v) then error("VM: integrity check failed"

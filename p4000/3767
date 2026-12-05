@@ -1,0 +1,1 @@
+ocal _rn=_rt.n;if _0xa48053==0 then for _i=1,_rn do _lIIl1I1I1I1[_l1lI1lIIII+_i-1]=_rt[_i] end;I1II11l1Ill=_l1lI1lIIII+_rn else local _want=_0xa48053-1;for _i=1,_want do _lIIl1I1I1I1[_l1lI1lIIII+_i-1]=_rt[_i] end end end end;do local _value=_lIIl1I1I1I1[_0xcf98e];_lIIl1I1I1I1[_g_rztdrywq]=_value end else error("VM: bad opcode "..tostring(_wdfoe

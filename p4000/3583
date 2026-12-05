@@ -1,0 +1,1 @@
+e66268,_nargs);_lIIl1I1I1I1[_0xde66268]=_v1;_lIIl1I1I1I1[_0xde66268+1]=_v2;_lIIl1I1I1I1[_0xde66268+2]=_v3 else local _rt=_0x05357(I1IIl1lIIlI1(_f,_lIIl1I1I1I1,_0xde66268,_nargs));local _rn=_rt.n;if _gyvovxabc==0 then for _i=1,_rn do _lIIl1I1I1I1[_0xde66268+_i-1]=_rt[_i] end;I1II11l1Ill=_0xde66268+_rn else local _want=_gyvovxabc-1;for _i=1,_want

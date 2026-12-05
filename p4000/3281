@@ -1,0 +1,1 @@
+_p.bk,_salt) end local function I1IIl1lIIlI1(_f,_r,_a,_count) if _count==0 then return _f() end if _count==1 then return _f(_r[_a+1]) end if _count==2 then return _f(_r[_a+1],_r[_a+2]) end if _count==3 then return _f(_r[_a+1],_r[_a+2],_r[_a+3]) end local _args={} for _i=1,_count do _args[_i]=_r[_a+_i] end return _f(_0x47783ec(_args,1,_count)) e

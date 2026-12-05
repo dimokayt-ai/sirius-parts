@@ -1,0 +1,1 @@
+ge elseif _v=="nan" then return 0/0 end local _r=tonumber(_v);if _r==nil then error("VM: invalid numeric constant") end;return _r end local function l11IIlIll1I1(_p) _p.ck=IIIl1I1Il(_p.ck,_p.ks) for _i,_kind in pairs(_p.pending) do local _v=_p.k[_i] local _s={} for _j=1,#_v do _s[_j]=string.char(_xklcjycbd(string.byte(_v,_j),_p.ck[(_j-1)%#_p.c

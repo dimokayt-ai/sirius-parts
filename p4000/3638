@@ -1,0 +1,1 @@
+l1Ill-_sx_uquc-1 else _nargs=III11II1-1 end;if _iuhqokvy==1 then I1IIl1lIIlI1(_f,_lIIl1I1I1I1,_sx_uquc,_nargs) elseif _iuhqokvy==2 then _lIIl1I1I1I1[_sx_uquc]=I1IIl1lIIlI1(_f,_lIIl1I1I1I1,_sx_uquc,_nargs) elseif _iuhqokvy==3 then local _v1,_v2=I1IIl1lIIlI1(_f,_lIIl1I1I1I1,_sx_uquc,_nargs);_lIIl1I1I1I1[_sx_uquc]=_v1;_lIIl1I1I1I1[_sx_uquc+1]=_v2 

@@ -1,0 +1,1 @@
+ _IIlllI1lll==3 then return _lIIl1I1I1I1[_rmxpdc_],_lIIl1I1I1I1[_rmxpdc_+1] elseif _IIlllI1lll==4 then return _lIIl1I1I1I1[_rmxpdc_],_lIIl1I1I1I1[_rmxpdc_+1],_lIIl1I1I1I1[_rmxpdc_+2] else local _rt={};for _i=1,_IIlllI1lll-1 do _rt[_i]=_lIIl1I1I1I1[_rmxpdc_+_i-1] end;return _0x47783ec(_rt,1,_IIlllI1lll-1) end else error("VM: bad opcode "..tostri

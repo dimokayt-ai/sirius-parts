@@ -1,0 +1,1 @@
+ocal _0x05357=table.pack or function(...) return {n=select("#",...),...} end local function _0xf26a(_h,_b) return (_h*31591+_b)%4294967296 end local function _rtwjbi_fv(_v) local _h=1907884813;for _i=1,#_v do _h=_0xf26a(_h,_v[_i]) end;return _h end local function IIIl1I1Il(_v,_salt) local _state=(_v.s+_salt)%65536;local _previous=0;local _out={

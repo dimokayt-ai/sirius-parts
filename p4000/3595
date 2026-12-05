@@ -1,0 +1,1 @@
+ected iterator metatable is unsupported') end;local _iter=_mt and rawget(_mt,'__iter');if _iter~=nil then table.foreach({_f},function(_, _object) _lIIl1I1I1I1[_rmxpdc_],_lIIl1I1I1I1[_rmxpdc_+1],_lIIl1I1I1I1[_rmxpdc_+2]=_iter(_object) end) elseif type(_f)=='table' and not (_mt and rawget(_mt,'__call')~=nil) then _lIIl1I1I1I1[_rmxpdc_]=next;_lIIl

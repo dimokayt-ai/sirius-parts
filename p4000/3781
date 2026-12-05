@@ -1,0 +1,1 @@
+d else error("VM: bad opcode "..tostring(_wdfoe_suzu)) end end end else if _wdfoe_suzu<=176 then if _wdfoe_suzu<=171 then if _wdfoe_suzu==170 then local _IIlllI1lll=256*_xklcjycbd(_0x38d452ca[_0x0606],llIIl1lII[(_0x0606-1)%_lI1lIlI1ll+1])+_xklcjycbd(_0x38d452ca[_0x0606+1],llIIl1lII[(_0x0606+1-1)%_lI1lIlI1ll+1]);_0x0606=_0x0606+2;local _rmxpdc_

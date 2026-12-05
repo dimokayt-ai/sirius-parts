@@ -1,0 +1,1 @@
+IIlI+1]=_v2 elseif _kwj_aqla==4 then local _v1,_v2,_v3=I1IIl1lIIlI1(_f,_lIIl1I1I1I1,IIlI1l1IIIlI,_nargs);_lIIl1I1I1I1[IIlI1l1IIIlI]=_v1;_lIIl1I1I1I1[IIlI1l1IIIlI+1]=_v2;_lIIl1I1I1I1[IIlI1l1IIIlI+2]=_v3 else local _rt=_0x05357(I1IIl1lIIlI1(_f,_lIIl1I1I1I1,IIlI1l1IIIlI,_nargs));local _rn=_rt.n;if _kwj_aqla==0 then for _i=1,_rn do _lIIl1I1I1I1[IIl

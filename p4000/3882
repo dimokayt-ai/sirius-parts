@@ -1,0 +1,1 @@
+I1==3 then local _v1,_v2=I1IIl1lIIlI1(_f,_lIIl1I1I1I1,_rmxpdc_,_nargs);_lIIl1I1I1I1[_rmxpdc_]=_v1;_lIIl1I1I1I1[_rmxpdc_+1]=_v2 elseif II1I1ll1I1==4 then local _v1,_v2,_v3=I1IIl1lIIlI1(_f,_lIIl1I1I1I1,_rmxpdc_,_nargs);_lIIl1I1I1I1[_rmxpdc_]=_v1;_lIIl1I1I1I1[_rmxpdc_+1]=_v2;_lIIl1I1I1I1[_rmxpdc_+2]=_v3 else local _rt=_0x05357(I1IIl1lIIlI1(_f,_lII

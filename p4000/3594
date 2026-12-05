@@ -1,0 +1,1 @@
+_wdfoe_suzu==104 then local _rmxpdc_=_xklcjycbd(_0x38d452ca[_0x0606],llIIl1lII[(_0x0606-1)%_lI1lIlI1ll+1])+_xklcjycbd(_0x38d452ca[_0x0606+1],llIIl1lII[(_0x0606+1-1)%_lI1lIlI1ll+1])*256;_0x0606=_0x0606+2;local _f=_lIIl1I1I1I1[_rmxpdc_];if type(_f)~='function' then local _mt=getmetatable(_f);if _mt~=nil and type(_mt)~='table' then error('VM: prot

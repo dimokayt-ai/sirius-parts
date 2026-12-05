@@ -1,0 +1,1 @@
+] end else error("VM: bad opcode "..tostring(_wdfoe_suzu)) end end else if _wdfoe_suzu<=147 then if _wdfoe_suzu==142 then local lI11II1lI1I1=_xklcjycbd(_0x38d452ca[_0x0606+1],llIIl1lII[(_0x0606+1-1)%_lI1lIlI1ll+1])+256*_xklcjycbd(_0x38d452ca[_0x0606],llIIl1lII[(_0x0606-1)%_lI1lIlI1ll+1]);local _lllI11ll=_xklcjycbd(_0x38d452ca[_0x0606+2+1],llIIl

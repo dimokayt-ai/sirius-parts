@@ -1,0 +1,1 @@
+elseif _iuhqokvy==4 then local _v1,_v2,_v3=I1IIl1lIIlI1(_f,_lIIl1I1I1I1,_sx_uquc,_nargs);_lIIl1I1I1I1[_sx_uquc]=_v1;_lIIl1I1I1I1[_sx_uquc+1]=_v2;_lIIl1I1I1I1[_sx_uquc+2]=_v3 else local _rt=_0x05357(I1IIl1lIIlI1(_f,_lIIl1I1I1I1,_sx_uquc,_nargs));local _rn=_rt.n;if _iuhqokvy==0 then for _i=1,_rn do _lIIl1I1I1I1[_sx_uquc+_i-1]=_rt[_i] end;I1II11l1

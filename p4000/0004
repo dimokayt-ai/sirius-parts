@@ -1,0 +1,1 @@
+) end for _i=1,4 do _h=_0xf26a(_h,_v%256);_v=math.floor(_v/256) end;return _h end local function _xmzagnu(_h,_v) _h=lII1Il111Il(_h,#_v) if type(_v)=="string" then for _i=1,#_v do _h=_0xf26a(_h,string.byte(_v,_i)) end else for _i=1,#_v do _h=_0xf26a(_h,_v[_i]) end end return _h end local function _sxvfoesqye(_h,_v) if _v.q then _h=_0xf26a(_h,1);

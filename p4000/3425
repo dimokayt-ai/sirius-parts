@@ -1,0 +1,1 @@
+IIl1lIIlI1(_f,_lIIl1I1I1I1,lIIl1IIl,_nargs) elseif _l1lIIIII11==2 then _lIIl1I1I1I1[lIIl1IIl]=I1IIl1lIIlI1(_f,_lIIl1I1I1I1,lIIl1IIl,_nargs) elseif _l1lIIIII11==3 then local _v1,_v2=I1IIl1lIIlI1(_f,_lIIl1I1I1I1,lIIl1IIl,_nargs);_lIIl1I1I1I1[lIIl1IIl]=_v1;_lIIl1I1I1I1[lIIl1IIl+1]=_v2 elseif _l1lIIIII11==4 then local _v1,_v2,_v3=I1IIl1lIIlI1(_f,_l
